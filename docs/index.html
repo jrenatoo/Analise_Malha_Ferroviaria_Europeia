@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RailConnect | Eficiência e redundância</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header><div class="wrap header"><div><div class="eyebrow">DCA3702 · UFRN · PROJETO FINAL</div><h1>Rail<span>Connect</span></h1><p>Eficiência e redundância da malha ferroviária europeia</p></div><div class="tag">12 capitais · 3 algoritmos</div></div></header>
+<main class="wrap">
+<p class="intro">Explore caminhos mínimos entre capitais e descubra o impacto de reduzir a rede à sua árvore geradora mínima.</p>
+<section class="metrics" aria-label="Indicadores da rede" id="metrics"></section>
+<div class="workspace">
+<section class="panel map-panel"><div class="panel-head"><div><h2>Mapa da rede</h2><p>Selecione a visualização para comparar as conexões.</p></div></div>
+<div class="tabs" role="group" aria-label="Visualização do mapa"><button data-mode="dijkstra" aria-pressed="true">Dijkstra</button><button data-mode="astar" aria-pressed="false">A*</button><button data-mode="mst" aria-pressed="false">Kruskal (MST)</button></div>
+<div class="map-frame"><svg id="map" viewBox="0 0 780 520" role="img" aria-label="Mapa geográfico das capitais europeias e conexões do modelo"><image href="mapa.svg" width="780" height="520"/><g id="links"></g><g id="cities"></g></svg></div>
+<div class="legend"><span><i class="line base"></i>Conexões da rede</span><span><i class="line route"></i>Caminho selecionado</span><span><i class="line removed"></i>Removidas na MST</span><span><i class="dot"></i>Nó explorado</span></div><p class="note">Conexões desenhadas em linha reta; não representam o traçado dos trilhos. Mapa-base: Natural Earth (domínio público).</p></section>
+<aside class="panel controls"><h2>Simular percurso</h2><p>Escolha duas capitais para executar os algoritmos.</p><form id="route-form"><label for="origin">Origem</label><select id="origin"></select><label for="destination">Destino</label><select id="destination"></select><button class="primary" type="submit">Calcular rotas</button></form><p id="error" role="alert" class="error"></p><div id="results" aria-live="polite"></div></aside>
+</div>
+<section class="panel explanation"><h2>O que a comparação mostra?</h2><div class="explain-grid"><div><h3>Dijkstra</h3><p>Prioriza o custo acumulado g(n). Encontra o caminho de menor peso na rede original.</p></div><div><h3>A*</h3><p>Prioriza g(n) + h(n), usando a distância de Haversine até o destino como heurística.</p></div><div><h3>Kruskal</h3><p>Seleciona as arestas de menor peso sem formar ciclos. Depois, Dijkstra mede o percurso na rede mínima.</p></div></div><p class="note">Modelo acadêmico não direcionado: os pesos são distâncias geográficas aproximadas, e os corredores podem exigir baldeações ou compartilhar trilhos. Não representa quilometragem ferroviária, horários, tarifas ou redundância física real.</p></section>
+</main><footer class="wrap">RailConnect · Algoritmos e Estrutura de Dados II · UFRN</footer>
+</body></html>

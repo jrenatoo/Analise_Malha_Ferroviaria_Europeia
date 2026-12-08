@@ -1,0 +1,235 @@
+{
+  "name": "RailConnect",
+  "directed": false,
+  "weight_unit": "km",
+  "weight_method": "Haversine, raio terrestre 6371 km, sem arredondamento no cálculo",
+  "description": "Grafo acadêmico simplificado de corredores ferroviários entre capitais selecionadas. As distâncias são geográficas, não ferroviárias. As arestas podem compartilhar trilhos reais e exigir baldeações.",
+  "nodes": [
+    {
+      "id": "LIS",
+      "name": "Lisboa",
+      "country": "Portugal",
+      "lat": 38.7223,
+      "lon": -9.1393
+    },
+    {
+      "id": "MAD",
+      "name": "Madrid",
+      "country": "Espanha",
+      "lat": 40.4168,
+      "lon": -3.7038
+    },
+    {
+      "id": "PAR",
+      "name": "Paris",
+      "country": "França",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    {
+      "id": "BRU",
+      "name": "Bruxelas",
+      "country": "Bélgica",
+      "lat": 50.8503,
+      "lon": 4.3517
+    },
+    {
+      "id": "AMS",
+      "name": "Amsterdã",
+      "country": "Países Baixos",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    {
+      "id": "LUX",
+      "name": "Luxemburgo",
+      "country": "Luxemburgo",
+      "lat": 49.6116,
+      "lon": 6.1319
+    },
+    {
+      "id": "BER",
+      "name": "Berlim",
+      "country": "Alemanha",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    {
+      "id": "BRN",
+      "name": "Berna",
+      "country": "Suíça",
+      "lat": 46.948,
+      "lon": 7.4474
+    },
+    {
+      "id": "VIE",
+      "name": "Viena",
+      "country": "Áustria",
+      "lat": 48.2082,
+      "lon": 16.3738
+    },
+    {
+      "id": "PRG",
+      "name": "Praga",
+      "country": "República Tcheca",
+      "lat": 50.0755,
+      "lon": 14.4378
+    },
+    {
+      "id": "BTS",
+      "name": "Bratislava",
+      "country": "Eslováquia",
+      "lat": 48.1486,
+      "lon": 17.1077
+    },
+    {
+      "id": "BUD",
+      "name": "Budapeste",
+      "country": "Hungria",
+      "lat": 47.4979,
+      "lon": 19.0402
+    }
+  ],
+  "edges": [
+    {
+      "source": "LIS",
+      "target": "MAD",
+      "weight": 502.44722230998315,
+      "corridor": "Via Entroncamento e Badajoz (e eventuais outras baldeações)",
+      "reference": "https://www.seat61.com/international-trains/trains-from-Lisbon.htm"
+    },
+    {
+      "source": "MAD",
+      "target": "PAR",
+      "weight": 1052.8922471483017,
+      "corridor": "Via Barcelona",
+      "reference": "https://www.seat61.com/international-trains/trains-from-Madrid.htm"
+    },
+    {
+      "source": "PAR",
+      "target": "BRU",
+      "weight": 263.97541640803456,
+      "corridor": "Corredor Paris–Bruxelas",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "PAR",
+      "target": "LUX",
+      "weight": 286.94946201738225,
+      "corridor": "Corredor Paris–Luxemburgo",
+      "reference": "https://www.interrail.com/en/plan-your-trip/tips-and-tricks/trains-europe/trains-country/trains-luxembourg"
+    },
+    {
+      "source": "PAR",
+      "target": "BRN",
+      "weight": 434.9584820313534,
+      "corridor": "Via Basel",
+      "reference": "https://www.tgv-lyria.com/fr/en/destination/train-route/paris-bern"
+    },
+    {
+      "source": "PAR",
+      "target": "BER",
+      "weight": 877.4633259175432,
+      "corridor": "Corredor via Alemanha, sem passar por Bruxelas",
+      "reference": "https://www.b-europe.com/EN/Routes/Paris-Berlin"
+    },
+    {
+      "source": "BRU",
+      "target": "AMS",
+      "weight": 172.97318203703662,
+      "corridor": "Corredor Bruxelas–Amsterdã",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "BRU",
+      "target": "LUX",
+      "weight": 187.08778501792617,
+      "corridor": "Corredor Bruxelas–Luxemburgo",
+      "reference": "https://www.interrail.com/en/plan-your-trip/tips-and-tricks/trains-europe/trains-country/trains-luxembourg"
+    },
+    {
+      "source": "BRU",
+      "target": "BER",
+      "weight": 650.647966436368,
+      "corridor": "Via Colônia",
+      "reference": "https://www.b-europe.com/EN/Destinations/Berlin"
+    },
+    {
+      "source": "AMS",
+      "target": "BER",
+      "weight": 576.087199915989,
+      "corridor": "Corredor Amsterdã–Berlim",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "LUX",
+      "target": "BER",
+      "weight": 601.9666712612018,
+      "corridor": "Corredor via Alemanha, com baldeações",
+      "reference": "https://www.seat61.com/international-trains/trains-from-Berlin.htm"
+    },
+    {
+      "source": "LUX",
+      "target": "BRN",
+      "weight": 311.75281382384355,
+      "corridor": "Via Mulhouse e Basel",
+      "reference": "https://www.rome2rio.com/Train/Bern/Luxembourg"
+    },
+    {
+      "source": "BRN",
+      "target": "VIE",
+      "weight": 683.6563072692404,
+      "corridor": "Via Zurique",
+      "reference": "https://www.rome2rio.com/Train/Bern/Vienna"
+    },
+    {
+      "source": "BER",
+      "target": "VIE",
+      "weight": 523.5449953624505,
+      "corridor": "Via Munique",
+      "reference": "https://www.seat61.com/international-trains/trains-from-Berlin.htm"
+    },
+    {
+      "source": "BER",
+      "target": "PRG",
+      "weight": 281.13299584651537,
+      "corridor": "Via Dresden",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "VIE",
+      "target": "PRG",
+      "weight": 250.8685635345942,
+      "corridor": "Corredor Viena–Praga",
+      "reference": "https://www.seat61.com/trains-and-routes/prague-to-vienna-by-train.htm"
+    },
+    {
+      "source": "VIE",
+      "target": "BTS",
+      "weight": 54.81780657248872,
+      "corridor": "Corredor Viena–Bratislava",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "VIE",
+      "target": "BUD",
+      "weight": 214.04428171108438,
+      "corridor": "Corredor Viena–Budapeste",
+      "reference": "https://www.seat61.com/european-train-travel.htm"
+    },
+    {
+      "source": "PRG",
+      "target": "BTS",
+      "weight": 289.22506649714705,
+      "corridor": "Via Brno",
+      "reference": "https://www.seat61.com/trains-and-routes/prague-to-budapest-by-train.htm"
+    },
+    {
+      "source": "BTS",
+      "target": "BUD",
+      "weight": 161.39721126301126,
+      "corridor": "Corredor Bratislava–Budapeste",
+      "reference": "https://www.seat61.com/trains-and-routes/prague-to-budapest-by-train.htm"
+    }
+  ]
+}
