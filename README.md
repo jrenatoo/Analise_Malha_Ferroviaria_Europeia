@@ -23,7 +23,7 @@ Projeto final da disciplina DCA3702 — Algoritmos e Estrutura de Dados II, UFRN
 ## Links
 
 - [Simulador interativo (GitHub Pages)](https://jrenatoo.github.io/Analise_Malha_Ferroviaria_Europeia/)
-- Vídeo de apresentação: PREENCHER COM O LINK DO VÍDEO
+- [Vídeo da Apresentação (Youtube)](https://youtu.be/MK90gWyV_5U)
 
 ## 1. Problema e objetivo
 
